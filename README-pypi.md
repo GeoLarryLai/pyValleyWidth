@@ -56,7 +56,7 @@ A second notebook, [`valley_width_example.ipynb`](https://github.com/GeoLarryLai
 pip install pyvalleywidth
 ```
 
-This also installs `topotoolbox`. Or, from a clone of this repository: `pip install -e .`, or create the conda environment with `conda env create -f environment.yml`.
+This also installs `topotoolbox`. pip has ready-made topotoolbox builds for Windows, Intel and Apple Silicon Macs and Linux x86_64 on Python 3.11 to 3.13. On Linux ARM (aarch64), on Python 3.10 and on Python 3.14 pip builds it from source, which takes a few minutes and needs a C++ compiler (for example `sudo apt install g++` on Ubuntu, or the Xcode command line tools on a Mac). Or, from a clone of this repository: `pip install -e .`, or create the conda environment with `conda env create -f environment.yml`.
 
 ## Quick start
 
